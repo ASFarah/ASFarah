@@ -25,7 +25,7 @@ You can click the Preview link to take a look at your changes.
 - **[Resilience in Orbital Cloud Computing: Replication and Fault Tolerance](https://github.com/ASFarah/Open_Positions/blob/main/CloudOrbital-FaultTolerance.pdf)** (PDF)\
   🎓 **A5 Internship** · 📅 **Start:** Early February 2027 · ⏳ **Duration:** 6 months\
   📍 **Location:** De Vinci Higher Education, 29 allée Le Corbusier, 92000 Nanterre, France\
-  👥 **Supervisors:** [Kenza Riahi](https://www.linkedin.com/in/kenza-riahi-28b28717b/), [Farah Aït-Salaht](https://asfarah.github.io/ASFarah/), [Daniel Wladdimiro](https://dwladdimiroc.github.io/#)
+  👥 **Supervisors:** [Kenza Riahi](https://www.linkedin.com/in/kenza-riahi-28b28717b/), [Daniel Wladdimiro](https://dwladdimiroc.github.io/#), [Farah Aït-Salaht](https://asfarah.github.io/ASFarah/)
 
 - **[Modular Simulation and Reproducible Benchmarking of Very Low Earth Orbit Cloud Constellations](https://github.com/ASFarah/Open_Positions/blob/main/CloudOrbital-Simulation.pdf)** (PDF)\
   🎓 **M2 / A5 Internship** · 📅 **Start:** February or March 2027 · ⏳ **Duration:** 6 months, ending in August 2027\
